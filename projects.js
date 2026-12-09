@@ -28,7 +28,7 @@ window.PORTFOLIO_PROJECTS = [
 ];
 window.PORTFOLIO_PROJECTS = [
   {
-    "id": "video-1",
+    "id": "video-2",
     "title": "Promotional content",
     "videoUrl": "https://youtube.com/shorts/EdVk5YmGVPg?si=rfXEkCMdyQ5N9PYp",
     "thumbUrl": "",
@@ -37,7 +37,7 @@ window.PORTFOLIO_PROJECTS = [
     "description":"Promotional content",
     "featured": false,
     "status": "published"
-"id": "video-1",
+"id": "video-3",
     "title": "Promotional content",
     "videoUrl": "https://youtube.com/shorts/kgvKg2qPTYM?si=ghVql7ER8JUjeQ_5",
     "thumbUrl": "",
@@ -46,9 +46,18 @@ window.PORTFOLIO_PROJECTS = [
     "description":"Promotional content",
     "featured": false,
     "status": "published"  
-id": "video-1",
+id": "video-4",
     "title": "Promotional content",
     "videoUrl": "https://youtube.com/shorts/8E3CN7fyjLY?si=iMwNB7OS4Jj5Lt8D",
+    "thumbUrl": "",
+    "category": "Video Editing",
+    "client": "",
+    "description":"Promotional content",
+    "featured": false,
+    "status": "published"
+id": "video-5",
+    "title": "Promotional content",
+    "videoUrl": "https://youtube.com/shorts/Uxv7W66RbOE?si=GvUWjwV-IBfvLI-e",
     "thumbUrl": "",
     "category": "Video Editing",
     "client": "",
