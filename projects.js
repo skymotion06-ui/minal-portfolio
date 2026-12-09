@@ -26,3 +26,14 @@ window.PORTFOLIO_PROJECTS = [
     "status": "published"
   }
 ];
+window.PORTFOLIO_PROJECTS = [
+  {
+    "id": "video-1",
+    "title": "Promotional content",
+    "videoUrl": "https://youtube.com/shorts/EdVk5YmGVPg?si=rfXEkCMdyQ5N9PYp",
+    "thumbUrl": "",
+    "category": "Video Editing",
+    "client": "",
+    "description":"Promotional content",
+    "featured": false,
+    "status": "published"
