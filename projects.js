@@ -13,4 +13,16 @@
 //   "featured": false,
 //   "status": "published"
 // }
-window.PORTFOLIO_PROJECTS = [];
+window.PORTFOLIO_PROJECTS = [
+  {
+    "id": "video-1",
+    "title": "Promotional content",
+    "videoUrl": "https://www.facebook.com/share/v/1MKDBFQqCQ/",
+    "thumbUrl": "",
+    "category": "Video Editing",
+    "client": "",
+    "description":"Promotional content",
+    "featured": false,
+    "status": "published"
+  }
+];
