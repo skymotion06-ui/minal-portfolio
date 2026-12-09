@@ -17,7 +17,7 @@ window.PORTFOLIO_PROJECTS = [
   {
     "id": "video-1",
     "title": "Promotional content",
-    "videoUrl": "https://www.facebook.com/share/v/1MKDBFQqCQ/",
+    "videoUrl": "https://youtube.com/shorts/h9gT1vtaWSI?si=LWa_bVX60uDMRPe5",
     "thumbUrl": "",
     "category": "Video Editing",
     "client": "",
