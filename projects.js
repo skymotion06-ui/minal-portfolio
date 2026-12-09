@@ -37,3 +37,21 @@ window.PORTFOLIO_PROJECTS = [
     "description":"Promotional content",
     "featured": false,
     "status": "published"
+"id": "video-1",
+    "title": "Promotional content",
+    "videoUrl": "https://youtube.com/shorts/kgvKg2qPTYM?si=ghVql7ER8JUjeQ_5",
+    "thumbUrl": "",
+    "category": "Video Editing",
+    "client": "",
+    "description":"Promotional content",
+    "featured": false,
+    "status": "published"  
+id": "video-1",
+    "title": "Promotional content",
+    "videoUrl": "https://youtube.com/shorts/8E3CN7fyjLY?si=iMwNB7OS4Jj5Lt8D",
+    "thumbUrl": "",
+    "category": "Video Editing",
+    "client": "",
+    "description":"Promotional content",
+    "featured": false,
+    "status": "published"
